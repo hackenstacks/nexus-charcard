@@ -81,3 +81,12 @@ nexus-charcard used by any other Go app in the stack
 ```
 
 *Sane · Simple · Secure · Stealthy · Beautiful*
+
+---
+
+## Author
+
+**Anon** — NeXuS founder
+
+- **GitHub:** [@hackenstacks](https://github.com/hackenstacks)
+- **Email:** [hackenstacks@gmail.com](mailto:hackenstacks@gmail.com)
